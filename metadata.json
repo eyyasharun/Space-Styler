@@ -1,0 +1,6 @@
+{
+  "name": "SpaceStyler",
+  "description": "A simple 3D interior design MVP application to style personal spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
